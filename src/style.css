@@ -1,5 +1,33 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background: green;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    background: white;;
+    margin: auto;
+    font-size: 80px;
+    border: 1px solid;
+    border-radius: 10px;
+    height: 410px;
+    width: 280px;
+    padding: 10px;
+}
+
+.top-suit{
+    display:flex;
+    justify-content: left;
+    justify-content: flex-start;
+    margin-top: auto;
+}
+
+.bottom-suit{
+    display: flex;
+    justify-content: right;
+    align-items: flex-end;
+    transform: scaleY(-1);
+    margin-top: auto;
 }
